@@ -1,0 +1,95 @@
+.crm-hero-banner {
+  background: linear-gradient(135deg, #1e3a8a 0%, #0ea5e9 100%);
+  padding: 48px 32px;
+  border-radius: 2px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  margin-bottom: 24px;
+}
+
+.crm-hero-title {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.crm-hero-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+}
+
+.crm-stat-card {
+  border-radius: 2px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  transition: all 0.3s;
+}
+
+.crm-stat-card:hover {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  transform: translateY(-2px);
+}
+
+.crm-kanban-column {
+  background: #f1f5f9;
+  border-radius: 2px;
+  padding: 16px;
+  min-height: 400px;
+}
+
+.crm-kanban-card {
+  background: white;
+  border-radius: 2px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  cursor: move;
+  transition: all 0.2s;
+}
+
+.crm-kanban-card:hover {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  transform: translateY(-1px);
+}
+
+.crm-footer {
+  background: #1e293b;
+  color: white;
+  padding: 32px 24px;
+  margin-top: 48px;
+}
+
+.crm-footer a {
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+
+.crm-footer a:hover {
+  color: #0ea5e9;
+}
+
+.crm-profile-header {
+  background: white;
+  border-radius: 2px;
+  padding: 24px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  margin-bottom: 24px;
+}
+
+.crm-activity-timeline {
+  background: white;
+  border-radius: 2px;
+  padding: 24px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+
+.crm-search-bar {
+  margin-bottom: 16px;
+}
+
+.crm-filter-section {
+  background: white;
+  border-radius: 2px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
